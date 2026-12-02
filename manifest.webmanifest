@@ -1,0 +1,18 @@
+{
+  "name": "支出メモ",
+  "short_name": "支出メモ",
+  "description": "支出を記録して月ごとに集計",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f4ef",
+  "theme_color": "#f6f4ef",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
